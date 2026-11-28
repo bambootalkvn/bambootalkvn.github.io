@@ -5,3 +5,8 @@
     background: #ffffff !important;
 }
 
+/* Hide the leaf icon in the footer */
+.site-footer .footer-brand > span:first-child {
+    display: none !important;
+}
+
