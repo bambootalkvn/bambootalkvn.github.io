@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#164c37">
+  <meta name="description" content="Bamboo Talk Homework Hub — bite-sized Vietnamese lessons, vocabulary flashcards, and interactive practice quizzes.">
+  <title>Bamboo Talk | Homework Hub</title>
+  <link rel="icon" type="image/png" href="assets/favicon.png">
+  <link rel="stylesheet" href="style.css">
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="#home" aria-label="Bamboo Talk home">
+      <span class="brand-symbol" aria-hidden="true">竹<span class="bubble">•••</span></span>
+      <span><strong>Bamboo<span>Talk</span></strong><small>Speak Vietnamese. Feel at Home.</small></span>
+    </a>
+    <nav class="top-nav" aria-label="Main navigation"><a href="#lessons">Lessons</a><a href="#practice">Practice</a><a href="#about">About</a></nav>
+    <a class="nav-cta" href="#lessons">Start learning <span>↗</span></a>
+  </header>
+  <main>
+    <section class="hero" id="home" aria-labelledby="hero-title">
+      <div class="hero-copy">
+        <span class="eyebrow"><span class="pulse"></span> YOUR LITTLE VIETNAMESE CORNER</span>
+        <h1 id="hero-title">A little practice.<br><em>A lot of progress.</em></h1>
+        <p>Xin chào! 👋 Welcome to your Bamboo Talk Homework Hub. Review useful Vietnamese phrases, play with vocabulary, and practise speaking at your own pace.</p>
+        <div class="hero-actions"><a class="button primary" href="#lessons">Explore lessons <span aria-hidden="true">→</span></a><a class="button outline" href="#practice">Try a quick quiz ↗</a></div>
+        <div class="hero-tags"><span>🌱 Beginner friendly</span><span>💬 Speaking focused</span><span>🎲 Fun mini quizzes</span></div>
+      </div>
+      <div class="hero-visual">
+        <img src="assets/teacher.jpg" alt="Bamboo Talk teacher welcoming a student to an online Vietnamese class" loading="eager">
+        <div class="visual-sticker sticker-top">🇻🇳 Xin chào!</div>
+        <div class="visual-sticker sticker-bottom"><span class="sticker-star">✦</span> Learn with confidence</div>
+      </div>
+      <div class="hero-deco deco-one" aria-hidden="true">✳</div><div class="hero-deco deco-two" aria-hidden="true">✴</div>
+    </section>
+    <section class="stats" aria-label="Learning overview">
+      <div><span class="stat-icon">📚</span><strong>4</strong><small>Starter lessons</small></div>
+      <div><span class="stat-icon">🧩</span><strong>20</strong><small>Quiz questions</small></div>
+      <div><span class="stat-icon">🌿</span><strong id="completed-count">0</strong><small>Lessons completed on this device</small></div>
+      <div><span class="stat-icon">✨</span><strong id="progress-pct">0%</strong><small>Your learning progress</small></div>
+    </section>
+    <section class="lessons-section section-wrap" id="lessons" aria-labelledby="lessons-title">
+      <div class="section-top"><div><span class="kicker">YOUR LEARNING PATH</span><h2 id="lessons-title">Small steps, <em>big conversations.</em></h2><p>Pick a topic and start with a few everyday words. Every lesson includes flashcards and a short quiz.</p></div><span class="section-side">BEGINNER • A1</span></div>
+      <div class="lesson-grid" id="lesson-grid"></div>
+    </section>
+    <section class="workshop section-wrap" id="practice">
+      <div class="workshop-header"><div><span class="kicker">PRACTISE WITH BAMBOO TALK</span><h2>Let's speak <em>Vietnamese!</em></h2><p>Choose a lesson to flip vocabulary cards and check what you remember.</p></div><div class="workshop-flower" aria-hidden="true">✿</div></div>
+      <div class="workshop-content">
+        <div class="lesson-picker" role="tablist" aria-label="Choose lesson" id="lesson-picker"></div>
+        <div id="learning-panel" aria-live="polite"></div>
+      </div>
+    </section>
+    <section class="about-section section-wrap" id="about">
+      <div class="about-art"><span>Xin<br>chào!</span><div class="leaf-shape">❧</div></div>
+      <div><span class="kicker">A NOTE FROM YOUR TEACHER</span><h2>It's okay to make mistakes. <em>Keep talking.</em></h2><p>Language learning is a journey, not a race. Review a few words after each Zoom lesson, say them out loud, and celebrate every small win.</p><p class="muted-note">Homework Hub is your self-practice space. Your teacher will review speaking and pronunciation during class.</p></div>
+    </section>
+  </main>
+  <footer class="site-footer"><div><strong>🌿 Bamboo Talk</strong><small>Speak Vietnamese. Feel at Home.</small></div><p>Made for curious Vietnamese learners. 💚</p><a href="#home">Back to top ↑</a></footer>
+  <dialog id="result-dialog" aria-labelledby="result-title"><div class="result-dialog-inner"><div class="result-emoji" id="result-emoji">🎉</div><h2 id="result-title">Great work!</h2><p id="result-summary"></p><div class="result-actions"><button class="button primary" id="result-again">Try again</button><button class="button outline" id="result-close">Back to lesson</button></div></div></dialog>
+</body>
+</html>
