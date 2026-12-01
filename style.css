@@ -49,3 +49,8 @@
   display: block !important;
 }
 
+/* Move Xin chao sticker upward */
+.hero-visual .visual-sticker.sticker-top {
+    transform: translateY(-35px) !important;
+}
+
