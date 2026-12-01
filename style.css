@@ -60,3 +60,24 @@
     z-index: 10 !important;
 }
 
+/* Bamboo Talk - Reposition both stickers */
+
+.hero-visual .visual-sticker.sticker-top {
+    position: absolute !important;
+    top: 12% !important;
+    left: auto !important;
+    right: 5% !important;
+    transform: none !important;
+    z-index: 10 !important;
+}
+
+.hero-visual .visual-sticker.sticker-bottom {
+    position: absolute !important;
+    top: 62% !important;
+    bottom: auto !important;
+    left: auto !important;
+    right: 4% !important;
+    transform: none !important;
+    z-index: 10 !important;
+}
+
