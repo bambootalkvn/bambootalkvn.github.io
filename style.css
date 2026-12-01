@@ -54,3 +54,9 @@
     transform: translateY(-35px) !important;
 }
 
+/* Move Xin chao sticker above teacher's head */
+.hero-visual .visual-sticker.sticker-top {
+    transform: translateY(-115px) !important;
+    z-index: 10 !important;
+}
+
