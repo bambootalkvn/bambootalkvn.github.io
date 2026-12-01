@@ -81,3 +81,13 @@
     z-index: 10 !important;
 }
 
+/* Bamboo Talk - Make teacher photo smaller */
+
+.hero-visual {
+    width: 85% !important;
+    max-width: 440px !important;
+    height: auto !important;
+    aspect-ratio: 1 / 1 !important;
+    margin: 0 auto !important;
+}
+
