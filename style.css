@@ -129,3 +129,34 @@
     display: none !important;
 }
 
+/* Bamboo Talk - Frame follows poster size */
+
+.hero-visual {
+    width: min(100%, 440px) !important;
+    height: auto !important;
+    aspect-ratio: auto !important;
+    min-height: 0 !important;
+    padding: 6px !important;
+    border: 6px solid #ffffff !important;
+    border-radius: 24px !important;
+    box-sizing: border-box !important;
+    background: #ffffff !important;
+    overflow: hidden !important;
+    display: block !important;
+    margin: 0 auto !important;
+}
+
+.hero-visual > img {
+    width: 100% !important;
+    height: auto !important;
+    aspect-ratio: auto !important;
+    max-height: none !important;
+    object-fit: contain !important;
+    display: block !important;
+    border-radius: 14px !important;
+}
+
+.hero-visual .visual-sticker {
+    display: none !important;
+}
+
