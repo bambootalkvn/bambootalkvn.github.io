@@ -91,3 +91,8 @@
     margin: 0 auto !important;
 }
 
+/* Hide both stickers on the teacher photo */
+.hero-visual .visual-sticker {
+    display: none !important;
+}
+
