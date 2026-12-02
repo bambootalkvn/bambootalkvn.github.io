@@ -27,6 +27,39 @@
   display: block;
 }
 
+/* Bamboo Talk - Frame fits the poster */
+
+.hero-visual {
+    width: min(100%, 440px) !important;
+    height: auto !important;
+    aspect-ratio: 1101 / 1536 !important;
+    padding: 8px !important;
+    border: 8px solid white !important;
+    border-radius: 32px !important;
+    box-sizing: border-box !important;
+    background: white !important;
+    overflow: hidden !important;
+    box-shadow: none !important;
+}
+
+.hero-visual::before,
+.hero-visual::after {
+    display: none !important;
+}
+
+.hero-visual > img {
+    width: 100% !important;
+    height: 100% !important;
+    object-fit: contain !important;
+    object-position: center !important;
+    border-radius: 18px !important;
+    display: block !important;
+}
+
+.hero-visual .visual-sticker {
+    display: none !important;
+}
+
 /* Fix Bamboo Talk teacher photo */
 
 .hero-visual {
