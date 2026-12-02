@@ -160,3 +160,11 @@
     display: none !important;
 }
 
+/* Bamboo Talk - Slightly smaller poster */
+
+.hero-visual {
+    width: min(80%, 395px) !important;
+    max-width: 395px !important;
+    margin: 0 auto !important;
+}
+
