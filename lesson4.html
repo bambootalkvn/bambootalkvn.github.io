@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="theme-color" content="#f8d7e7"><title>Lesson 4 Homework | Bamboo Talk</title>
+<style>
+:root{--ink:#503b4c;--pink:#d74e8f;--pale:#fff2f8;--edge:#f1c7d9;--green:#236b54;--mint:#e1f1e6;--muted:#765f70;--white:#fff}
+*{box-sizing:border-box}body{margin:0;background:#fff8fc;font-family:Inter,'Segoe UI',Arial,sans-serif;color:var(--ink);line-height:1.5}button,input,textarea,select{font:inherit}button{cursor:pointer}header{background:linear-gradient(122deg,#ffe5f0,#f4fff5);padding:22px 16px 30px;border-bottom:2px solid var(--edge)}.shell{max-width:980px;margin:auto}.brand{display:flex;align-items:center;gap:9px;color:#185a40;font-size:18px;font-weight:800}.brand img{width:42px;height:38px;object-fit:contain}.brand small{display:block;font-size:11px;font-weight:500;color:#6e8674}h1{font-size:clamp(29px,5vw,43px);margin:18px 0 3px;line-height:1.2}header p{margin:4px 0;color:#72546c}.pill{display:inline-block;background:#fff;border:1px solid #efc7d8;border-radius:60px;padding:6px 14px;color:#aa3977;font-weight:700;font-size:13px}.layout{max-width:980px;margin:25px auto 55px;padding:0 14px}.section{background:white;border:1px solid var(--edge);border-radius:22px;padding:22px;margin:20px 0;box-shadow:0 8px 22px #c14f8310}.section h2{margin:0 0 6px;font-size:23px}.section .hint{margin:0 0 20px;color:var(--muted);font-size:14px}h3{font-size:17px}.vocab-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:13px}.vocab{border:1px solid #f1c5d8;border-radius:17px;overflow:hidden;background:#fff}.vocab img.person{width:100%;height:170px;object-fit:cover;object-position:center 24%;display:block;background:#faefea}.vocab .info{padding:12px}.flag{width:45px;height:29px;object-fit:cover;border:1px solid #ddd;border-radius:4px;vertical-align:middle;margin-right:6px}.vocab b{display:block;margin:9px 0 3px;color:#205b47}.vocab small{color:#675766}.q{padding:13px 0;border-bottom:1px solid #f7e6ee}.q:last-child{border-bottom:0}.q label.qtitle{display:block;font-weight:650;margin:0 0 8px}.q select,.q input[type=text],.q input[type=number],textarea{border:1px solid #dfb8ce;border-radius:10px;padding:10px 12px;outline-color:#da6297;background:#fff;color:var(--ink);width:100%;max-width:550px}.q select{max-width:350px}.q small{display:block;color:#806979;margin-top:4px}.choices{display:flex;flex-wrap:wrap;gap:8px}.choices label{border:1px solid #e8c6d5;background:#fff9fc;border-radius:11px;padding:9px 12px;cursor:pointer}.choices label:has(input:checked){background:#ffe2ef;border-color:#db5998}.choices input{accent-color:#c74a88}.grid-2{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}.mini-flag{display:flex;align-items:center;gap:12px}.mini-flag img{width:84px;height:52px;object-fit:cover;border:1px solid #eee;border-radius:7px}.tag{font-size:13px;background:#e9f5ed;color:#246d51;border-radius:40px;padding:3px 10px;font-weight:700}.help{padding:12px 16px;background:#ecf7ee;border-radius:12px;margin:13px 0;color:#295e49}.response{border:1px solid #edcbd9;border-radius:14px;background:#fffafd;padding:16px;margin-top:14px}.response h3{margin:0 0 8px}.response textarea{max-width:none;min-height:118px;resize:vertical}.buttons{display:flex;gap:10px;flex-wrap:wrap;margin-top:18px}.btn{border:0;border-radius:13px;background:#ce508f;color:white;font-weight:800;padding:12px 19px}.btn.secondary{background:#e6f4e9;color:#206647;border:1px solid #c3dfcf}.feedback{font-size:14px;color:#a23c61;margin-top:7px;min-height:20px}.correct{color:#27764a}.score{font-size:26px;font-weight:850;color:#286b52}.footer{color:#7c6c76;text-align:center;padding:18px}.hidden{display:none}.compact{font-size:14px}.pill-step{font-size:12px;font-weight:800;color:#8f3472;letter-spacing:.04em;margin-bottom:8px}.summary{background:#f5fff6;border:1px solid #cce6d0;border-radius:16px;padding:16px;margin-top:15px}button:focus-visible,select:focus-visible,textarea:focus-visible{outline:3px solid #ec94c3} @media(max-width:670px){.vocab-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.grid-2{grid-template-columns:1fr}.section{padding:17px}.vocab img.person{height:145px}}@media(max-width:400px){.vocab-grid{grid-template-columns:1fr}}
+</style></head>
+<body><header><div class="shell"><div class="brand"><img src="lesson4-logo.png" alt="Bamboo Talk"><div>Bamboo Talk<small>Speak Vietnamese. Feel at Home.</small></div></div><div style="margin-top:16px"><span class="pill">LESSON 4 · HOMEWORK</span></div><h1>Introducing People &amp; Nationalities</h1><p>Meet new friends and learn where they are from.</p></div></header>
+<main class="layout">
+<section class="section"><h2>1. Vocabulary · Nationalities</h2><p class="hint">Look at the pictures and flags. Read the Vietnamese words aloud.</p><div id="vocab" class="vocab-grid"></div></section>
+<section class="section" id="sectionA"><div class="pill-step">VOCABULARY PRACTICE</div><h2>2. Match the flags</h2><p class="hint">Choose the correct Vietnamese nationality for each flag.</p><div id="flags" class="grid-2"></div></section>
+<section class="section" id="sectionB"><div class="pill-step">GRAMMAR PRACTICE</div><h2>3. Anh ấy · Chị ấy · Em ấy</h2><p class="hint">Choose the most suitable phrase for the person described. For this exercise, assume the speaker is an adult.</p><div id="pronouns"></div></section>
+<section class="section" id="sectionC"><div class="pill-step">SENTENCE PRACTICE</div><h2>4. Complete the sentences</h2><p class="hint">Choose the missing word to make a correct sentence.</p><div id="blanks"></div></section>
+<section class="section" id="sectionD"><div class="pill-step">WORD ORDER</div><h2>5. Put the words in order</h2><p class="hint">Type the complete Vietnamese sentence. Include the correct accents.</p><div id="ordering"></div></section>
+<section class="section"><div class="pill-step">READING</div><h2>6. Read &amp; answer</h2><div class="help">Chào bạn! Đây là James. Anh ấy 28 tuổi. Anh ấy là người Anh. Đây là Mai. Chị ấy 22 tuổi. Chị ấy là người Việt Nam.</div><div id="reading"></div></section>
+<section class="section"><div class="pill-step">WRITING</div><h2>7. Introduce a friend</h2><p class="hint">Choose one fictional person from this lesson. Write 4–5 sentences in Vietnamese: name, pronoun, age and nationality.</p><div class="help">Example: Đây là James. Anh ấy là bạn tôi. Anh ấy 28 tuổi. Anh ấy là người Anh.</div><label for="writing" style="font-weight:700">Your paragraph</label><textarea id="writing" placeholder="Đây là ..." rows="5" style="margin-top:8px;width:100%;max-width:none"></textarea><div class="feedback" id="writingStatus" aria-live="polite"></div></section>
+<section class="section"><div class="pill-step">SPEAKING</div><h2>8. Speaking practice</h2><p class="hint">Choose a person from the vocabulary cards. Introduce them aloud for about 30 seconds.</p><div class="help">Speak in Vietnamese: “Đây là … Anh ấy / Chị ấy … tuổi. Anh ấy / Chị ấy là người …”</div><div class="response"><label><input type="checkbox" id="speakingDone"> I have practiced speaking aloud (or recorded a voice message for my teacher).</label></div><p class="compact">For voice messages, record using your phone or messaging app and send the recording to your teacher separately.</p></section>
+<section class="section"><h2>Check your answers</h2><p class="hint">The automatic score covers Vocabulary, Grammar, Sentence Practice, Word Order and Reading. Writing and Speaking are reviewed by your teacher.</p><div class="buttons"><button class="btn" id="grade">Check answers</button><button class="btn secondary" id="copy">Copy homework summary</button><button class="btn secondary" id="reset">Start again</button></div><div class="summary hidden" id="result" aria-live="polite"></div></section>
+<footer class="footer">Bamboo Talk · Speak Vietnamese. Feel at Home.</footer>
+</main>
+<script>
+'use strict';
+const people=[
+{key:'uk',name:'James',age:28,nation:'người Anh',english:'British',pronoun:'Anh ấy'},
+{key:'usa',name:'Alex',age:26,nation:'người Mỹ',english:'American',pronoun:'Anh ấy'},
+{key:'japan',name:'Yuki',age:24,nation:'người Nhật',english:'Japanese',pronoun:'Chị ấy'},
+{key:'vietnam',name:'Mai',age:22,nation:'người Việt Nam',english:'Vietnamese',pronoun:'Chị ấy'},
+{key:'korea',name:'Yuna',age:27,nation:'người Hàn Quốc',english:'Korean',pronoun:'Chị ấy'},
+{key:'france',name:'Claire',age:35,nation:'người Pháp',english:'French',pronoun:'Chị ấy'}
+];
+const nations=people.map(x=>x.nation);
+const shuffled=['người Nhật','người Pháp','người Anh','người Hàn Quốc','người Việt Nam','người Mỹ'];
+const qFlags=[people[2],people[0],people[4],people[5],people[3],people[1]];
+const pronouns=[
+{q:'An adult man named James',a:'anh ấy'},
+{q:'An adult woman named Mai',a:'chị ấy'},
+{q:'A younger friend named Nam',a:'em ấy'},
+{q:'An adult woman named Yuna',a:'chị ấy'}];
+const fill=[
+{q:'Đây ___ James.',a:'là',options:['là','ấy','người']},
+{q:'Anh ấy ___ tuổi.',a:'28',options:['người','28','là']},
+{q:'Chị ấy là ___ Mỹ.',a:'người',options:['của','nước nào','người']},
+{q:'Anh ấy là người ___?',a:'nước nào',options:['nước nào','tuổi','bạn tôi']},
+{q:'Đây là ___ tôi.',a:'bạn',options:['tuổi','bạn','người']},
+{q:'Kia ___ chị Mai.',a:'là',options:['ấy','là','nào']}
+];
+const orders=[
+{q:'là / Đây / James',a:'Đây là James.'},
+{q:'người / Anh / là / Anh ấy',a:'Anh ấy là người Anh.'},
+{q:'tuổi / Chị ấy / 26',a:'Chị ấy 26 tuổi.'},
+{q:'nước nào / Em ấy / là / người',a:'Em ấy là người nước nào?'}];
+const reads=[
+{q:'James bao nhiêu tuổi?',a:'28',options:['22','28','35']},
+{q:'Mai là người nước nào?',a:'người Việt Nam',options:['người Mỹ','người Việt Nam','người Anh']},
+{q:'James là người nước nào?',a:'người Anh',options:['người Nhật','người Anh','người Hàn Quốc']}];
+const el=id=>document.getElementById(id);
+const clean=s=>String(s||'').normalize('NFC').toLocaleLowerCase('vi').replace(/[.,!?]/g,'').replace(/\s+/g,' ').trim();
+function opts(values,blank='Select an answer'){return `<option value="">${blank}</option>`+values.map(v=>`<option value="${v}">${v}</option>`).join('');}
+function makeField(container,id,label,field,helper=''){
+ const div=document.createElement('div');div.className='q';div.innerHTML=`<label class="qtitle" for="${id}">${label}</label>${field}<div class="feedback" id="${id}-fb" aria-live="polite"></div>${helper?`<small>${helper}</small>`:''}`;el(container).append(div)
+}
+people.forEach(x=>{let card=document.createElement('article');card.className='vocab';card.innerHTML=`<img class="person" src="lesson4-${x.key}-person.jpg" alt="Person representing ${x.english} cultural clothing"><div class="info"><div><img class="flag" src="lesson4-${x.key}-flag.jpg" alt="${x.english} flag"><span>${x.name} · ${x.age} tuổi</span></div><b>${x.nation}</b><small>${x.english}</small></div>`;el('vocab').append(card)});
+qFlags.forEach((x,i)=>makeField('flags',`flag${i}`,`<span class="mini-flag"><img src="lesson4-${x.key}-flag.jpg" alt="Flag ${i+1}"> ${i+1}. Which nationality?</span>`,`<select id="flag${i}">${opts(shuffled)}</select>`));
+pronouns.forEach((x,i)=>makeField('pronouns',`pro${i}`,`${i+1}. ${x.q}`,`<select id="pro${i}">${opts(['anh ấy','chị ấy','em ấy'])}</select>`));
+fill.forEach((x,i)=>makeField('blanks',`fill${i}`,`${i+1}. ${x.q}`,`<select id="fill${i}">${opts(x.options)}</select>`));
+orders.forEach((x,i)=>makeField('ordering',`order${i}`,`${i+1}. ${x.q}`,`<input type="text" spellcheck="false" autocomplete="off" id="order${i}" placeholder="Write the full sentence...">`));
+reads.forEach((x,i)=>makeField('reading',`read${i}`,`${i+1}. ${x.q}`,`<select id="read${i}">${opts(x.options)}</select>`));
+const all=[...qFlags.map((x,i)=>({id:`flag${i}`,a:x.nation})),...pronouns.map((x,i)=>({id:`pro${i}`,a:x.a})),...fill.map((x,i)=>({id:`fill${i}`,a:x.a})),...orders.map((x,i)=>({id:`order${i}`,a:x.a})),...reads.map((x,i)=>({id:`read${i}`,a:x.a}))];
+function mark(){let score=0;for(const q of all){const val=el(q.id).value;const good=clean(val)===clean(q.a);if(good)score++;const fb=el(q.id+'-fb');fb.className='feedback'+(good?' correct':'');fb.textContent=good?'✓ Correct':val?`Try again. Correct answer: ${q.a}`:`Not answered. Correct answer: ${q.a}`;}let text=el('writing').value.trim();el('writingStatus').textContent=text?'Writing saved on this page. Your teacher will review it.':'Remember to write your paragraph before submitting.';el('result').classList.remove('hidden');el('result').innerHTML=`<div class="score">${score} / ${all.length}</div><p>Automatically marked exercises completed.</p><p>Writing: ${text?'Completed':'Not completed'} · Speaking: ${el('speakingDone').checked?'Practiced':'Not marked as practiced'}</p>`;return score;}
+el('grade').addEventListener('click',mark);
+el('copy').addEventListener('click',async()=>{let score=mark();let s=`BAMBOO TALK — LESSON 4 HOMEWORK\nAuto-scored questions: ${score}/${all.length}\n\nWriting:\n${el('writing').value.trim()||'(not completed)'}\n\nSpeaking: ${el('speakingDone').checked?'Practiced':'Not yet marked as practiced'}\n\nPlease review my writing and speaking.\n`;try{await navigator.clipboard.writeText(s);alert('Homework summary copied! You can paste it into your message to the teacher.')}catch(e){const ta=document.createElement('textarea');ta.value=s;ta.style.width='100%';ta.rows=12;el('result').append(ta);ta.focus();ta.select();alert('Select and copy the summary shown below.')}});
+el('reset').addEventListener('click',()=>{if(confirm('Clear all answers and start again?')){for(const q of all){el(q.id).value='';el(q.id+'-fb').textContent=''}el('writing').value='';el('writingStatus').textContent='';el('speakingDone').checked=false;el('result').classList.add('hidden');window.scrollTo({top:0,behavior:'smooth'})}});
+</script></body></html>
